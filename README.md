@@ -2,10 +2,10 @@
 
 Community OpenClaw plugin providing agent tools for the **official public UniFi APIs**. No MCP server or subprocess is required. Not affiliated with, endorsed by, or an official product of Ubiquiti.
 
-Package: `@baumus/openclaw-unifi` · plugin ID: `unifi` · version: `0.2.4`
-Release **0.2.4** retains the clean package build from 0.2.3. This source revision supports OpenClaw 2026.11.1 and 2026.11.2; it does not publish a new package release.
+Package: `@baumus/openclaw-unifi` · plugin ID: `unifi` · version: `0.2.5`
+Release **0.2.5** removes the OpenClaw upper version limit. Earlier releases keep their original requirements.
 
-Target hosts: **OpenClaw 2026.11.1 and 2026.11.2** (experimental plugin SDK). Earlier plugin releases retain their existing host declarations; this source revision does not claim compatibility with untested hosts. Node 24.22.1+ or 26.12.1+ is required.
+Requires **OpenClaw 2026.11.1 or newer** (experimental plugin SDK). An open range is not a guarantee of compatibility with every future SDK. Node 24.22.1+ or 26.12.1+ is required.
 
 ## Coverage
 
@@ -38,12 +38,12 @@ Official Cloud Connector requirements include console firmware >=5.0.3, console 
 Use the registry route once the version is published:
 
 ```sh
-openclaw plugins install clawhub:@baumus/openclaw-unifi@0.2.4
+openclaw plugins install clawhub:@baumus/openclaw-unifi@0.2.5
 # Or the ClawHub package route:
 openclaw plugins install clawhub:@baumus/openclaw-unifi
 ```
 
-For a local source build use `npm pack`, then `openclaw plugins install npm-pack:/absolute/path/to/baumus-openclaw-unifi-0.2.4.tgz`. Installation and activation change your host; they are operator actions, not part of build/tests.
+For a local source build use `npm pack`, then `openclaw plugins install npm-pack:/absolute/path/to/baumus-openclaw-unifi-0.2.5.tgz`. Installation and activation change your host; they are operator actions, not part of build/tests.
 
 ## Quick setup — one token field
 

@@ -66,7 +66,7 @@ Request JSON is bounded to 1 MiB, 48 nesting levels and 100,000 visited nodes. U
 
 The manifest declares `apiKey` as `configContracts.secretInputs.paths` with `ownerKind: capability`. The host validates the reference in source config, resolves to an in-memory runtime string, and fails that capability cold on resolution failure. Tool calls use `getRuntimeConfig` first, then a supplied runtime snapshot, then registration's resolved `api.pluginConfig` only where no snapshot API exists. A present but unavailable/removed current snapshot never falls back.
 
-This source revision targets OpenClaw 2026.11.1 and 2026.11.2. Static metadata uses the exported SDK contract; metadata generation/validation and runtime-registration consistency are tested. Other host versions require their own compatibility validation. The host API comparator does not accept npm-style OR (`||`) ranges, so peer, API and minimum-Gateway declarations use the same bounded conjunction (`>=2026.11.1 <=2026.11.2`).
+OpenClaw peer, API and Gateway requirements share one minimum (`>=2026.11.1`). Build metadata records the actual SDK, not a maximum host version.
 
 ## Recovery and verification ownership
 

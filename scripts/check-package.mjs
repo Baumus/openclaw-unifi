@@ -40,7 +40,7 @@ try{
  execFileSync("tar",["-xzf",tarball,"-C",temporary]);
  const extracted=join(temporary,"package");
  const pkg=JSON.parse(readFileSync(join(extracted,"package.json")));
- assert.equal(pkg.type,"module");assert.deepEqual(pkg.openclaw.extensions,["./dist/index.js"]);assert.equal(pkg.peerDependencies.openclaw,">=2026.11.1 <=2026.11.2");
+ assert.equal(pkg.type,"module");assert.deepEqual(pkg.openclaw.extensions,["./dist/index.js"]);assert.equal(pkg.peerDependencies.openclaw,">=2026.11.1");
  assert.deepEqual(pkg.openclaw.build,{openclawVersion:hostVersion,pluginSdkVersion:hostVersion},"package must record the SDK used for this build");
  assert.deepEqual(Object.keys(pkg.dependencies).sort(),["ajv","ajv-formats","typebox"]);
  assert.equal(readFileSync(join(extracted,"assets/icon.png")).subarray(0,8).toString("hex"),"89504e470d0a1a0a");
